@@ -1,0 +1,17 @@
+**Points of Agreement**
+- Both articles agree that there are serious concerns surrounding the use of AI facial recognition technology, particularly in relation to reliability and the violation of constitutional rights and personal privacy.
+- Both articles criticise the lack of laws governing the use of such technology.
+- Both articles highlight incidents where these technologies have led to negative outcomes, such as false arrests or perceived discriminatory actions.
+
+**Points of Disagreement**
+- Article A primarily focuses on the use of facial recognition technology by law enforcement, while Article B broadens the discussion to include other forms of biometric surveillance in various public and private settings.
+- Article A specifically discusses the potential for AI facial recognition technology to lead to false arrests, while Article B raises broader concerns about privacy invasion and discrimination.
+
+**Tone and Bias**
+- Both articles have a critical tone towards the use of AI facial recognition and other biometric surveillance technologies.
+- Article A seems to primarily criticise law enforcement's use of facial recognition technology, while Article B criticises the technology's use in a broader range of settings.
+- Both articles appear to be biased against the use of these technologies, with Article B showing a stronger bias due to its broader scope of criticism.
+
+**Unique Perspectives or Assumptions**
+- Article A uniquely focuses on the specific issue of false arrests due to facial recognition technology, assuming that this is a significant problem.
+- Article B takes a broader perspective, criticising the use of biometric surveillance technologies in various settings and assuming that these technologies are a threat to privacy, civil liberties, and human rights. It uniquely highlights how these technologies are integrated into everyday appliances and devices.

@@ -1,0 +1,68 @@
+2025-07-30 21:45:53,511 [ERROR] Unhandled exception occurred
+Traceback (most recent call last):
+  File "C:\python_projects\article_compare_bot\main.py", line 16, in <module>
+    main()
+    ^^^^
+NameError: name 'main' is not defined. Did you mean: 'min'?
+2025-07-31 06:05:22,952 [ERROR] Unhandled exception occurred
+Traceback (most recent call last):
+  File "C:\python_projects\article_compare_bot\main.py", line 78, in <module>
+    main()
+  File "C:\python_projects\article_compare_bot\main.py", line 61, in main
+    send_email(report_path, summary_paths)
+TypeError: send_email() missing 1 required positional argument: 'to_email'
+2025-07-31 06:11:30,519 [ERROR] Unhandled exception occurred
+Traceback (most recent call last):
+  File "C:\python_projects\article_compare_bot\main.py", line 80, in <module>
+    main()
+  File "C:\python_projects\article_compare_bot\main.py", line 62, in main
+    send_email(report_path, summary_paths, to_email=to_email)
+  File "C:\python_projects\article_compare_bot\src\email_utils.py", line 14, in send_email
+    msg.set_content(body)
+  File "C:\Users\tomoa\AppData\Local\Programs\Python\Python312\Lib\email\message.py", line 1203, in set_content
+    super().set_content(*args, **kw)
+  File "C:\Users\tomoa\AppData\Local\Programs\Python\Python312\Lib\email\message.py", line 1133, in set_content
+    content_manager.set_content(self, *args, **kw)
+  File "C:\Users\tomoa\AppData\Local\Programs\Python\Python312\Lib\email\contentmanager.py", line 35, in set_content
+    handler = self._find_set_handler(msg, obj)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\tomoa\AppData\Local\Programs\Python\Python312\Lib\email\contentmanager.py", line 58, in _find_set_handler
+    raise KeyError(full_path_for_error)
+KeyError: 'builtins.list'
+2025-07-31 07:36:41,429 [ERROR] Unhandled exception occurred
+Traceback (most recent call last):
+  File "C:\python_projects\article_compare_bot\main.py", line 82, in <module>
+    main()
+  File "C:\python_projects\article_compare_bot\main.py", line 64, in main
+    send_email(subject="Article Comparison Report", body=body, to_email=to_email, attachments=[report_path] + summary_paths)
+  File "C:\python_projects\article_compare_bot\src\email_utils.py", line 24, in send_email
+    smtp.send_message(msg)
+  File "C:\Users\tomoa\AppData\Local\Programs\Python\Python312\Lib\smtplib.py", line 975, in send_message
+    return self.sendmail(from_addr, to_addrs, flatmsg, mail_options,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\tomoa\AppData\Local\Programs\Python\Python312\Lib\smtplib.py", line 897, in sendmail
+    raise SMTPDataError(code, resp)
+smtplib.SMTPDataError: (554, b'5.0.0 Error: no such user')
+2025-07-31 07:55:03,627 [ERROR] Unhandled exception occurred
+Traceback (most recent call last):
+  File "C:\python_projects\article_compare_bot\main.py", line 82, in <module>
+    main()
+  File "C:\python_projects\article_compare_bot\main.py", line 64, in main
+    send_email(subject="Article Comparison Report", body=body, to_email=to_email, attachments=[report_path] + summary_paths)
+  File "C:\python_projects\article_compare_bot\src\email_utils.py", line 24, in send_email
+    smtp.send_message(msg)
+  File "C:\Users\tomoa\AppData\Local\Programs\Python\Python312\Lib\smtplib.py", line 975, in send_message
+    return self.sendmail(from_addr, to_addrs, flatmsg, mail_options,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\tomoa\AppData\Local\Programs\Python\Python312\Lib\smtplib.py", line 897, in sendmail
+    raise SMTPDataError(code, resp)
+smtplib.SMTPDataError: (554, b'5.0.0 Error: no such user')
+2025-07-31 08:05:00,885 [ERROR] Unhandled exception occurred
+Traceback (most recent call last):
+  File "C:\python_projects\article_compare_bot\main.py", line 82, in <module>
+    main()
+  File "C:\python_projects\article_compare_bot\main.py", line 70, in main
+    send_notification(topic)
+  File "C:\python_projects\article_compare_bot\src\notify_pushover.py", line 19, in send_notification
+    safe_print("\u274c Pushover failed:", response.status, response.reason)
+TypeError: safe_print() takes 1 positional argument but 3 were given

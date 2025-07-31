@@ -1,0 +1,6 @@
+- The article scrutinizes the portrayal of hackers in China Daily and The New York Times from 2001-2020, focusing on the main social actors and targets in hacking.
+- The study found that both media outlets have shown a positive transformation in the image-building of hackers in the 21st century.
+- The New York Times tends to negatively represent specific countries in their hacker discourse, while China Daily tends to defend against US hacking allegations.
+- In terms of targets, China Daily primarily mentions government websites, while The New York Times emphasizes government websites, officials' emails, large technology companies, and election infrastructure.
+- The different framing of hackers by the two media outlets is influenced by their respective ideologies and the socio-political landscapes of China and the US.
+- The study suggests that the media's representation of hackers can provide insights into how national identities are constructed.

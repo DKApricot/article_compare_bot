@@ -1,0 +1,6 @@
+- The article proposes a new approach to crime scene investigation (CSI) using a digital aid called the Digital Companion for Crime Scene Investigation (DC4CSI). This is a model-based digital engineering proof of concept that aims to streamline and improve the process of evidence recovery.
+- The DC4CSI is designed to incorporate forensic expert support, integrate with physical environments and devices, and use OPCloud, a digital platform that can express, exhibit, and execute any type of system using Object Process Methodology (OPM). 
+- The authors argue that this new approach will provide a common language for crime scene investigators and other parties involved, reduce the reliance on traditional checklist-based work, and enhance decision automation for more effective and efficient evidence recovery.
+- The authors' reasoning is based on the idea that the current methods used in CSI, which rely heavily on human experience, memory, judgment, and decision-making, could be improved upon with the use of digital aids. 
+- The tone of the article is academic and informative, presenting a new concept and explaining its potential benefits in a factual and straightforward manner.
+- Within the debate on how to improve CSI methods, this article takes the position that digital aids and model-based digital engineering could provide significant improvements.

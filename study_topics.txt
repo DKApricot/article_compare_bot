@@ -1,0 +1,34 @@
+hard disk drive forensics #technical
+solid state drive technology #technical
+digital evidence recovery #technical
+file system analysis #technical
+ram analysis in cybercrime #technical
+python data structures: lists vs dictionaries #technical
+random key selection in python #technical
+interactive programming in python #technical
+algorithm design from user input #technical
+python algorithm implementation #technical
+hash functions and collisions #technical
+encryption basics and key management #technical
+symmetric encryption in practice #technical
+asymmetric cryptography and public key infrastructure #technical
+everyday use of encryption technology #ethical
+deepfake detection and ethics #ethical
+generative AI fundamentals #technical
+large language models and their applications #technical
+non-text generative AI (images, audio, video) #technical
+tor network and anonymity #technical
+darknet markets and security risks #ethical
+encryption ethics and human rights #ethical
+government control of encryption #ethical
+encryption legislation and backdoors #legal
+cyberattack methods and case studies #technical
+computer misuse legislation (UK) #legal
+computer misuse prosecutions (UK) #legal
+uk data protection laws and enforcement #legal
+talktalk data breach and legal impact #legal
+freedom of speech vs digital regulation #ethical
+misinformation and fake news #ethical
+teaching critical thinking in digital age #educational
+media bias and algorithmic neutrality #ethical
+debunking and prebunking strategies #educational

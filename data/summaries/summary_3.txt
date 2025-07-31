@@ -1,0 +1,6 @@
+- The main argument of the article is that digital forensics, which involves retrieving information from digital devices for legal purposes, is increasingly important due to the rise in cyber threats and attacks.
+- The article highlights the various domains of digital forensics, including network, server, computer, internet, social media, memory, online gaming, data/disk, and VR forensics. It also outlines the steps involved in investigating digital crimes: identification, recovery, investigation, validation, and presentation of evidence.
+- The article points out challenges faced by the field, such as technical, legal, and resource issues, and the constant rise of malware, which hinders the forensic sector.
+- The study aims to explore new dimensions of digital forensics such as internet forensics, social media forensics, and IoT forensics in various emerging fields.
+- The article seems to take a neutral tone, presenting facts about the field of digital forensics and the challenges it faces.
+- The article's position within the debate is not explicitly mentioned, but it seems to advocate for the continued development and exploration of digital forensics due to its crucial role in addressing cyber threats and attacks.
